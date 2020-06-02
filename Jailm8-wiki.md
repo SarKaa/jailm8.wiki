@@ -30,13 +30,18 @@ Before jailbreaking
 4. Click quit in checkra1n
 5. You should be at a command prompt
 6. This step depends on the OS you wish to boot into:
+
 To boot android, make sure you have run isetup on your device beforehand, and then type "android"
+
 To boot into linux, which doesn't require any prior setup, simply type "linux"
+
 7. You should boot into your desired OS
 
 ## Irecovery
 If your device gets stuck in recovery mode, you can use the irecovery command to get it out of recovery
+
 Simply type "irecovery -n" to get your phone out of recovery
+
 To see all of the irecovery commands, type "irecovery -h"
 
 ## Chimera1n
@@ -47,11 +52,14 @@ This is an experimental feature, and I don't recommend using it, but if you do w
 4. Type the command "chimera1n"
 5. Type in your ssh password, the default is "alpine"
 6. If all goes well, you should have bootstrapped your device with chimera1n
+
 Note: The "chimera1n" command is half of the original chimera1n script by coolstar, and it trasnfers the other half to your device over ssh/sftp. This has not been tested properly, but I can guarantee that it does not have any excess code that breaks anything. The code is literally 99% made by coolstar, but has just been modified slightly to work without iproxy and wifi.
 
 ## SSH
 SSH is not fully tested, but it cannot harm your device unless you do something wrong
+
 To ssh onto your device, connect it to your computer with a usb cable and type "ssh -p 4444 root@127.0.0.1"
+
 If this command does work for everybody, then I will add it as a simpler command, probably something like "iterm" or something
 
 ## Additions
