@@ -53,12 +53,12 @@ This is an experimental feature, and I don't recommend using it, but if you do w
 5. Type in your ssh password, the default is "alpine"
 6. If all goes well, you should have bootstrapped your device with chimera1n
 
-Note: The "chimera1n" command is half of the original chimera1n script by coolstar, and it trasnfers the other half to your device over ssh/sftp. This has not been tested properly, but I can guarantee that it does not have any excess code that breaks anything. The code is literally 99% made by coolstar, but has just been modified slightly to work without iproxy and wifi.
+Note: The "chimera1n" command is half of the original chimera1n script by coolstar, and it transfers the other half to your device over ssh/sftp. This has not been tested properly, but I can guarantee that it does not have any excess code that breaks anything. The code is literally 99% made by coolstar, but has just been modified slightly to work without iproxy and wifi.
 
 ## SSH
-SSH is not fully tested, but it cannot harm your device unless you do something wrong
+SSH is not fully tested, but it cannot harm your device unless you misuse it
 
-To ssh onto your device, connect it to your computer with a usb cable and type "ssh -p 4444 root@127.0.0.1"
+To ssh onto your device, make sure it is jailbroken with checkra1n, and connect it to your computer with a usb cable and type "ssh -p 4444 root@127.0.0.1"
 
 If this command does work for everybody, then I will add it as a simpler command, probably something like "iterm" or something
 
