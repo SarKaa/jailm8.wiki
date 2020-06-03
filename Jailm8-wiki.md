@@ -50,10 +50,11 @@ This is an experimental feature, and I don't recommend using it, but if you do w
 2. Re-jailbreak with checkra1n, but do not open the loader app
 3. Quit checkra1n, and enter the command prompt
 4. Type the command "chimera1n"
-5. Type in your ssh password, the default is "alpine"
+5. Type in your ssh password, it should ask twice, the default is "alpine"
 6. If all goes well, you should have bootstrapped your device with chimera1n
+7. Download the new version of chimera1n (odyssey-rain) from [here](https://github.com/coolstar/Odyssey-bootstrap/raw/master/chimera1n-deploy-linux-macos.sh) and copy to your device, and run it over ssh or from mterminal
 
-Note: The "chimera1n" command is half of the original chimera1n script by coolstar, and it transfers the other half to your device over ssh/sftp. This has not been tested properly, but I can guarantee that it does not have any excess code that breaks anything. The code is literally 99% made by coolstar, but has just been modified slightly to work without iproxy and wifi.
+Note: The "chimera1n" command is half of the original chimera1n script by coolstar, and it transfers the other half to your device over ssh/sftp. This has not been tested properly, but I can guarantee that it does not have any excess code that breaks anything. The code is literally 99% made by coolstar, but has just been modified slightly to work without iproxy and wifi. There is a newer version of chimera1n, which needs to be installed from your device itself, as long as you run the chimera1n command from jailm8
 
 ## SSH
 SSH is not fully tested, but it cannot harm your device unless you misuse it
