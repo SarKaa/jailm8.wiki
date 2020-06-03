@@ -45,7 +45,6 @@ Simply type "irecovery -n" to get your phone out of recovery
 To see all of the irecovery commands, type "irecovery -h"
 
 ## Chimera1n
-This doesn’t work yet!
 This is an experimental feature, and I don't recommend using it, but if you do want to:
 1. Restore rootfs with the loader app
 2. Re-jailbreak with checkra1n, but do not open the loader app
@@ -57,13 +56,9 @@ This is an experimental feature, and I don't recommend using it, but if you do w
 Note: The "chimera1n" command is half of the original chimera1n script by coolstar, and it transfers the other half to your device over ssh/sftp. This has not been tested properly, but I can guarantee that it does not have any excess code that breaks anything. The code is literally 99% made by coolstar, but has just been modified slightly to work without iproxy and wifi.
 
 ## SSH
-The ssh feature is currently broken
-
 SSH is not fully tested, but it cannot harm your device unless you misuse it
 
-To ssh onto your device, make sure it is jailbroken with checkra1n, and connect it to your computer with a usb cable and type "ssh -p 4444 root@127.0.0.1"
-
-If this command does work for everybody, then I will add it as a simpler command, probably something like "iterm" or something
+To ssh onto your device, make sure it is jailbroken with checkra1n, and connect it to your computer with a usb cable and type "ssh -p 4444 root@127.0.0.1", or simply use the command "iterm"
 
 ## Additions
 This is no longer just a checkra1n iso, it is now a tool for much more, which is why I am open to more additions, so feel free to ask by filing an issue [here](https://github.com/SarKaa/jailm8/issues/)
