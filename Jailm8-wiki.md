@@ -19,7 +19,7 @@ This is just like any other bootable version of checkra1n, but with lots of new 
 6. Once the write process finishes, switch your computer off
 7. Turn your computer on, but enter the bios settings or a one time boot menu using a hotkey (these are different depending on the computer)
 8. Select your usb drive from the boot menu
-9. It should say GRUB LOADING, and eventually load into checkra1n
+9. It should say GRUB LOADING, and eventually load into checkra1n, if you get an authentication error, try disabling secure or safe boot
 10. To jailbreak normally, simply continue, otherwise follow the next part
 
 ## Project sandcastle
