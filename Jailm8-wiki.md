@@ -10,7 +10,7 @@ This is just like any other bootable version of checkra1n, but with lots of new 
 
 ## Instructions
 
-1. Download the latest release from [here](https://github.com/SarKaa/jailm8/releases)
+1. Download the latest release from [here](https://github.com/SarKaa/jailm8/releases/latest)
 2. Download the latest version of rufus from [here](https://rufus.ie/)
 3. Plug in your usb drive, and open rufus
 4. Select the iso you downloaded from step 1
