@@ -17,6 +17,7 @@ This is just like any other bootable version of checkra1n, but with lots of new 
 5. Click start
 
 **Warning: This will format your usb and delete all data, so make sure to make a backup of any important files**
+
 6. Once the write process finishes, switch your computer off
 7. Turn your computer on, but enter the bios settings or a one time boot menu using a hotkey (these are different depending on the computer)
 8. Select your usb drive from the boot menu
