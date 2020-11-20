@@ -52,4 +52,4 @@ This is no longer just a checkra1n iso, it is now a tool for much more, which is
 
 
 ## More support
-If you need help, or just wanna talk, your welcome to join my discord server at https://discord.gg/7p8cWGaw
+If you need help, or just wanna talk, your welcome to join my discord server at https://discord.gg/VDUFB3gpeQ
