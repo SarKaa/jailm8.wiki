@@ -49,3 +49,7 @@ To see all of the irecovery commands, type "irecovery -h"
 
 ## Additions
 This is no longer just a checkra1n iso, it is now a tool for much more, which is why I am open to more additions, so feel free to ask by filing an issue [here](https://github.com/SarKaa/jailm8/issues/)
+
+
+## More support
+If you need help, or just wanna talk, your welcome to join my discord server at https://discord.gg/7p8cWGaw
