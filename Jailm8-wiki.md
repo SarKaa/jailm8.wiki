@@ -14,6 +14,9 @@ This is just like any other bootable version of checkra1n, but with lots of new 
 2. Download the latest version of rufus from [here](https://rufus.ie/)
 3. Plug in your usb drive, and open rufus
 4. Select the iso you downloaded from step 1
+
+**Make sure that the filesystem is set to FAT or FAT32, NTFS breaks jailm8**
+
 5. Click start
 
 **Warning: This will format your usb and delete all data, so make sure to make a backup of any important files**
