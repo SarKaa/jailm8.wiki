@@ -3,7 +3,7 @@
 This is just like any other bootable version of checkra1n, but with lots of new features
 
 ## Requirements
-* A usb drive with at least 200 Mb of storage
+* A usb drive with only one partition, and at least 200 Mb of storage
 * An amd64 computer
 * An idevice
 * A usb cable to connect to the idevice
